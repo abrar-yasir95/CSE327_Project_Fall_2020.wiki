@@ -7,6 +7,14 @@ Followed this tutorial on you tube
 Using HTML
 Used HTML to make forms.
 
+Example:
+<form>
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname">
+</form>
+
 
 
 
